@@ -1,4 +1,5 @@
 # HORIZON-90S — Lunar South Pole Mission Navigator
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://horizon-90s-6ioruxphktrvhr8zqzsb8e.streamlit.app/)
 
 An interactive Artemis Lunar South Pole mission-planning dashboard built with **Python, Streamlit, Plotly, NumPy, Pandas**, and the **NASA JPL Horizons API**.
 
